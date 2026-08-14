@@ -26,7 +26,7 @@ function press(number) {
 
     else {
 
-        display.innerText = display.innerText + number;
+        display.innerText = display.innerText.trimEnd() + " " + number;
 
     }
 
