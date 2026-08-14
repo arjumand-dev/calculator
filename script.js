@@ -26,7 +26,22 @@ function press(number) {
 
     else {
 
-        display.innerText = display.innerText.trimEnd() + " " + number;
+        let current = display.innerText;
+
+        // If the display ends with an operator,
+        // add a space before the new number.
+        if (/[+\-*/]\s*$/.test(current)) {
+
+            display.innerText = current.trimEnd() + " " + number;
+
+        }
+
+        // Otherwise, continue the current number normally.
+        else {
+
+            display.innerText = current + number;
+
+        }
 
     }
 
